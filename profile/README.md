@@ -3,7 +3,7 @@
 
 <!-- Inserir aqui o banner oficial e a logo, após validar os caminhos e a autorização de uso. -->
 
-# Ilumine.Educa
+# Ilumine
 
 ### Tecnologia que ilumina diferentes caminhos de aprendizagem.
 
